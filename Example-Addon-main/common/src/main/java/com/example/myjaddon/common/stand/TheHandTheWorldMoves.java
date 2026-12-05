@@ -2,6 +2,7 @@ package com.example.myjaddon.common.stand;
 
 import com.example.myjaddon.common.attack.TheHandTheWorldEraseAttack;
 import com.example.myjaddon.common.attack.TheHandTheWorldEraseGroundAttack;
+import com.example.myjaddon.common.attack.TheHandTheWorldStomp2Attack;
 import com.example.myjaddon.common.register.SoundRegistry;
 import com.mojang.datafixers.util.Either;
 import it.unimi.dsi.fastutil.ints.IntSet;
@@ -30,7 +31,7 @@ import net.minecraft.world.level.block.Blocks;
  * H is JCraft's ultimate key. Mouse 5 is JCraft's utility key.
  */
 public final class TheHandTheWorldMoves {
-    public static final SimpleUppercutAttack<TheHandTheWorldEntity> CROUCHING_LIGHT_FOLLOWUP = new SimpleUppercutAttack<TheHandTheWorldEntity>(0,
+    public static final TheHandTheWorldStomp2Attack CROUCHING_LIGHT_FOLLOWUP = new TheHandTheWorldStomp2Attack(0,
             13, 20, 0.6f, 6f, 15, 1.75f, 0.3f, 0.4f, -0.3f)
             .withAnim(TheHandTheWorldEntity.State.CROUCHING_LIGHT_FOLLOWUP)
             .withImpactSound(JSoundRegistry.IMPACT_1)

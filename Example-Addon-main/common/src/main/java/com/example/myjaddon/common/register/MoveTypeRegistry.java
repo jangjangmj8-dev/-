@@ -3,6 +3,7 @@ package com.example.myjaddon.common.register;
 import com.example.myjaddon.ExampleAddon;
 import com.example.myjaddon.common.attack.TheHandTheWorldEraseAttack;
 import com.example.myjaddon.common.attack.TheHandTheWorldEraseGroundAttack;
+import com.example.myjaddon.common.attack.TheHandTheWorldStomp2Attack;
 import dev.architectury.registry.registries.DeferredRegister;
 import dev.architectury.registry.registries.RegistrySupplier;
 import net.arna.jcraft.api.JRegistries;
@@ -22,4 +23,8 @@ public interface MoveTypeRegistry {
     RegistrySupplier<MoveType<?>> ERASE_GROUND = REGISTRY.register(
             "the_hand_the_world_erase_ground",
             () -> TheHandTheWorldEraseGroundAttack.Type.INSTANCE);
+
+    RegistrySupplier<MoveType<?>> STOMP2 = REGISTRY.register(
+            "the_hand_the_world_stomp2",
+            () -> TheHandTheWorldStomp2Attack.Type.INSTANCE);
 }
