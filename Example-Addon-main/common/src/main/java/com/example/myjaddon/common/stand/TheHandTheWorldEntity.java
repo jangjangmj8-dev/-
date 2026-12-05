@@ -22,6 +22,10 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.level.Level;
 import org.joml.Vector3f;
 
+import java.util.HashSet;
+import java.util.Set;
+import java.util.UUID;
+
 /**
  * Standalone stand that keeps The Hand's body and attacks, and uses The World's time.
  * JCraft's The Hand is a different stand type and is left unchanged.
@@ -33,10 +37,10 @@ public class TheHandTheWorldEntity extends StandEntity<TheHandTheWorldEntity, Th
             State.class);
     public static final StandData DATA = StandData.builder()
             .info(StandInfo.builder()
-                    .name(Component.translatable("entity.myjaddon.the_hand_the_world"))
-                    .proCount(4)
+                    .name(Component.translatable("entity.thehandtheworld.the_hand_the_world"))
+                    .proCount(5)
                     .conCount(2)
-                    .freeSpace(Component.translatable("entity.myjaddon.the_hand_the_world.desc"))
+                    .freeSpace(Component.translatable("entity.thehandtheworld.the_hand_the_world.desc"))
                     .skinName(Component.literal("Shift"))
                     .skinName(Component.literal("Inversion"))
                     .skinName(Component.literal("Deletion"))
@@ -45,6 +49,7 @@ public class TheHandTheWorldEntity extends StandEntity<TheHandTheWorldEntity, Th
             .build();
 
     private boolean timeStopActive;
+    private final Set<UUID> timestopVictims = new HashSet<>();
 
     public TheHandTheWorldEntity(Level world) {
         super(StandTypeRegistry.THE_HAND_THE_WORLD.get(), world);
@@ -57,7 +62,41 @@ public class TheHandTheWorldEntity extends StandEntity<TheHandTheWorldEntity, Th
     }
 
     /**
-     * Keeps the extra 100-block freeze running, then plays the resume sound when time returns.
+     * @return true while this stand's timestop freeze is running
+     */
+    public boolean isTimestopActive() {
+        return timeStopActive && tsTime > 0;
+    }
+
+    /**
+     * Remembers a mob hit during this timestop so it can be erased on resume.
+     *
+     * @param victimId uuid of the hit mob
+     */
+    public void markTimestopVictim(UUID victimId) {
+        timestopVictims.add(victimId);
+    }
+
+    /**
+     * Clears tracked timestop victims without erasing them.
+     */
+    public void clearTimestopVictims() {
+        timestopVictims.clear();
+    }
+
+    /**
+     * Takes ownership of the current victim set and clears the stand's list.
+     *
+     * @return mobs marked during this timestop
+     */
+    public Set<UUID> drainTimestopVictims() {
+        Set<UUID> copy = new HashSet<>(timestopVictims);
+        timestopVictims.clear();
+        return copy;
+    }
+
+    /**
+     * Keeps the extra 100-block freeze running, then erases hit mobs when time returns.
      */
     @Override
     public void tick() {
@@ -68,12 +107,14 @@ public class TheHandTheWorldEntity extends StandEntity<TheHandTheWorldEntity, Th
         }
         if (before <= 0 && tsTime > 0) {
             timeStopActive = true;
+            clearTimestopVictims();
             TheHandTheWorldTimestop.extend(this, tsTime, true);
             ExampleAddon.LOGGER.info("The Hand: The World stopped time for {} ticks", tsTime);
         } else if (timeStopActive && tsTime > 0) {
             TheHandTheWorldTimestop.extend(this, tsTime, false);
         } else if (timeStopActive && tsTime <= 0) {
             timeStopActive = false;
+            TheHandTheWorldTimestopHits.eraseMarkedMobs(this);
             TheHandTheWorldTimestop.playResume(this);
             ExampleAddon.LOGGER.info("The Hand: The World resumed time");
         }

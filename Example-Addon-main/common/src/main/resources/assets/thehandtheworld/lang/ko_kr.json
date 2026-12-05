@@ -1,0 +1,15 @@
+{
+  "entity.thehandtheworld.the_hand_the_world": "더 핸드: 더 월드",
+  "entity.thehandtheworld.the_hand_the_world.desc": "더 핸드의 기술에, H키 시간정지와 마우스 5번 14칸 타임스킵을 붙인 스탠드.",
+  "entity.thehandtheworld.the_hand_the_world.info.desc": "더 핸드의 소거와 잡기에, 시간정지와 타임스킵을 더한 스탠드.",
+  "entity.thehandtheworld.the_hand_the_world.info.pro1": "반복되는 무서운 공격",
+  "entity.thehandtheworld.the_hand_the_world.info.pro2": "강력하고 방어불가능한 기술들",
+  "entity.thehandtheworld.the_hand_the_world.info.pro3": "많은 기절기",
+  "entity.thehandtheworld.the_hand_the_world.info.pro4": "다양한 방어기",
+  "entity.thehandtheworld.the_hand_the_world.info.pro5": "시간 정지로 초속 박살",
+  "entity.thehandtheworld.the_hand_the_world.info.con1": "가위바위보처럼 명확한 카운터",
+  "entity.thehandtheworld.the_hand_the_world.info.con2": "낮은 속도",
+  "subtitles.thehandtheworld.the_hand_world_summon": "더 핸드: 더 월드 소환",
+  "subtitles.thehandtheworld.the_hand_world_timestop": "시간이 멈춘다",
+  "subtitles.thehandtheworld.the_hand_world_timeresume": "시간이 다시 흐른다"
+}

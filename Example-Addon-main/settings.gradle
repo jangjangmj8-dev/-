@@ -7,7 +7,7 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'myjaddon'
+rootProject.name = 'thehandtheworld'
 
 include 'common'
 include 'fabric'

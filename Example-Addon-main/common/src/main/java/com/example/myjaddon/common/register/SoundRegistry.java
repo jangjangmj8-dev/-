@@ -8,7 +8,7 @@ import net.minecraft.sounds.SoundEvent;
 
 /**
  * Sound events for The Hand: The World.
- * Drop matching {@code .ogg} files in {@code assets/myjaddon/sounds/}.
+ * Drop matching {@code .ogg} files in {@code assets/thehandtheworld/sounds/}.
  */
 public interface SoundRegistry {
     DeferredRegister<SoundEvent> REGISTRY = DeferredRegister.create(ExampleAddon.MOD_ID, Registries.SOUND_EVENT);

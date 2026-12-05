@@ -1,0 +1,15 @@
+{
+  "entity.thehandtheworld.the_hand_the_world": "The Hand: The World",
+  "entity.thehandtheworld.the_hand_the_world.desc": "The Hand's moves, with time stop on H and a 14-block time skip on mouse 5.",
+  "entity.thehandtheworld.the_hand_the_world.info.desc": "The Hand's erase and grab kit, plus timestop and timeskip.",
+  "entity.thehandtheworld.the_hand_the_world.info.pro1": "Terrifying repeating attacks",
+  "entity.thehandtheworld.the_hand_the_world.info.pro2": "Powerful unblockable moves",
+  "entity.thehandtheworld.the_hand_the_world.info.pro3": "Lots of stun tools",
+  "entity.thehandtheworld.the_hand_the_world.info.pro4": "Varied defensive options",
+  "entity.thehandtheworld.the_hand_the_world.info.pro5": "Timestop that shreds startup",
+  "entity.thehandtheworld.the_hand_the_world.info.con1": "Clear rock-paper-scissors counters",
+  "entity.thehandtheworld.the_hand_the_world.info.con2": "Low speed",
+  "subtitles.thehandtheworld.the_hand_world_summon": "The Hand: The World summons",
+  "subtitles.thehandtheworld.the_hand_world_timestop": "Time stops",
+  "subtitles.thehandtheworld.the_hand_world_timeresume": "Time resumes"
+}

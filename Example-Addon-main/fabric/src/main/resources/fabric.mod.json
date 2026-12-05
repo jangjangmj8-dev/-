@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "myjaddon",
+  "id": "thehandtheworld",
   "version": "${version}",
-  "name": "JCraft Example Addon",
-  "description": "This is an example description! Tell everyone what your mod is about!",
+  "name": "The Hand: The World",
+  "description": "JCraft addon: The Hand with time stop and time skip.",
   "authors": [
     "Me!"
   ],
@@ -12,7 +12,7 @@
     "sources": "https://github.com/FabricMC/fabric-example-mod"
   },
   "license": "CC0-1.0",
-  "icon": "assets/myjaddon/icon.png",
+  "icon": "assets/thehandtheworld/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
@@ -26,7 +26,7 @@
     ]
   },
   "mixins": [
-    "myjaddon.mixins.json"
+    "thehandtheworld.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.16.14",

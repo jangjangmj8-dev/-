@@ -13,21 +13,37 @@ public final class TheHandTheWorldBalance {
     public static final double JCRAFT_TIMESTOP_BOX_BLOCKS = 96.0;
     /** Time Skip distance, matching The World's timeskip. */
     public static final double TIME_SKIP_BLOCKS = 14.0;
-    /** Cooldown copied from The World's timestop. */
-    public static final int TIME_STOP_COOLDOWN = 1400;
-    /** Windup copied from The World's timestop pose. */
-    public static final int TIME_STOP_WINDUP = 45;
-    /** Move length copied from The World's timestop pose. */
-    public static final int TIME_STOP_MOVE_DURATION = 52;
+    /**
+     * Timestop cooldown.
+     * 20 seconds (400 ticks) shorter than The World's 1400.
+     */
+    public static final int TIME_STOP_COOLDOWN = 1000;
+    /**
+     * Windup before timestop starts.
+     * One second (20 ticks) faster than The World's 45.
+     */
+    public static final int TIME_STOP_WINDUP = 25;
+    /** Move length kept in step with the shorter windup. */
+    public static final int TIME_STOP_MOVE_DURATION = 32;
     /** Cooldown copied from The World's timeskip. */
     public static final int TIME_SKIP_COOLDOWN = 300;
-    /** Special 1 erase true damage, matching The Hand. */
-    public static final float ERASE_DAMAGE = 8.0f;
+    /** Special 1 (V) erase true damage. */
+    public static final float ERASE_DAMAGE = 12.0f;
     /**
-     * Special 3 grab-confirm erase true damage.
-     * Same erase rules as special 1, but roughly 3x the player damage.
+     * Special 3 (T) grab-confirm erase true damage.
+     * Same erase rules as special 1, higher player damage.
      */
-    public static final float GRAB_ERASE_DAMAGE = 24.0f;
+    public static final float GRAB_ERASE_DAMAGE = 50.0f;
+    /**
+     * Special 2 (G) stomp barrage per-hit damage.
+     * Six hits plus finisher should total {@link #STOMP_BARRAGE_TOTAL_DAMAGE}.
+     */
+    public static final float STOMP_BARRAGE_HIT_DAMAGE = 2.0f;
+    /** Special 2 (G) stomp barrage last-hit damage. */
+    public static final float STOMP_BARRAGE_FINISHER_DAMAGE = 12.0f;
+    /** Special 2 (G) total damage across all hits. */
+    public static final float STOMP_BARRAGE_TOTAL_DAMAGE =
+            STOMP_BARRAGE_HIT_DAMAGE * 6.0f + STOMP_BARRAGE_FINISHER_DAMAGE;
 
     private TheHandTheWorldBalance() {
     }

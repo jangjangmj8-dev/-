@@ -64,18 +64,18 @@ public final class TheHandTheWorldMoves {
             .noLoopPrevention()
             .withInfo(Component.literal("Punch"), Component.literal("Relatively quick combo starter."));
     public static final KnockdownAttack<TheHandTheWorldEntity> STOMP_BARRAGE_FINISHER = new KnockdownAttack<TheHandTheWorldEntity>(0,
-            6, 10, 1.0f, 6f, 6, 1.75f, 0.5f, 0.3f, 35)
+            6, 10, 1.0f, TheHandTheWorldBalance.STOMP_BARRAGE_FINISHER_DAMAGE, 6, 1.75f, 0.5f, 0.3f, 35)
             .withImpactSound(JSoundRegistry.IMPACT_1)
             .withImpactSound(JSoundRegistry.IMPACT_2)
             .withExtraHitBox(0, 0, 1)
             .withHitSpark(JParticleType.HIT_SPARK_2)
             .withInfo(Component.literal("Stomp Barrage (Last Hit)"), Component.literal("Lifts knocked down enemies off the ground."));
     public static final SimpleMultiHitAttack<TheHandTheWorldEntity> STOMP_BARRAGE = new SimpleMultiHitAttack<TheHandTheWorldEntity>(100,
-            33, 1.0f, 1.0f, 10, 1.5f, 0.3f, 0.2f, IntSet.of(6, 9, 13, 16, 19, 22))
+            33, 1.0f, TheHandTheWorldBalance.STOMP_BARRAGE_HIT_DAMAGE, 10, 1.5f, 0.3f, 0.2f, IntSet.of(6, 9, 13, 16, 19, 22))
             .withSound(JSoundRegistry.THE_HAND_KICK_BARRAGE)
             .withImpactSound(JSoundRegistry.IMPACT_1)
             .withFinisher(23, STOMP_BARRAGE_FINISHER)
-            .withInfo(Component.literal("Stomp Barrage"), Component.literal("Fast startup. Last hit knocks down."));
+            .withInfo(Component.literal("Stomp Barrage"), Component.literal("Fast startup. Last hit knocks down. Total damage 24."));
     public static final MainBarrageAttack<TheHandTheWorldEntity> BARRAGE = new MainBarrageAttack<TheHandTheWorldEntity>(240, 0,
             40, 0.75f, 0.8f, 30, 2f, 0.25f, 0f, 3, Blocks.DEEPSLATE.defaultDestroyTime())
             .withSound(JSoundRegistry.D4C_BARRAGE)
@@ -130,6 +130,7 @@ public final class TheHandTheWorldMoves {
             TheHandTheWorldBalance.TIME_STOP_MOVE_DURATION,
             Either.left(TheHandTheWorldBalance.TIME_STOP_TICKS))
             .withSound(SoundRegistry.THE_HAND_WORLD_TIMESTOP)
+            .withLingeringSounds()
             .withInfo(Component.literal("Timestop"), Component.literal("5 seconds"));
     public static final TimeSkipMove<TheHandTheWorldEntity> TIME_SKIP = new TimeSkipMove<TheHandTheWorldEntity>(
             TheHandTheWorldBalance.TIME_SKIP_COOLDOWN, TheHandTheWorldBalance.TIME_SKIP_BLOCKS, 2, 2, 1)

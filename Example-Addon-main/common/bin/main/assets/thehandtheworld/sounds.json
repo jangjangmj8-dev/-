@@ -1,0 +1,18 @@
+{
+  "the_hand_world_summon": {
+    "subtitle": "subtitles.thehandtheworld.the_hand_world_summon",
+    "sounds": [
+      "thehandtheworld:the_hand_world_summon"
+    ]
+  },
+  "the_hand_world_timestop": {
+    "subtitle": "subtitles.thehandtheworld.the_hand_world_timestop",
+    "sounds": [
+      "thehandtheworld:the_hand_world_timestop"
+    ]
+  },
+  "the_hand_world_timeresume": {
+    "subtitle": "subtitles.thehandtheworld.the_hand_world_timeresume",
+    "sounds": []
+  }
+}

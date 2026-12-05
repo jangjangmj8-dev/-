@@ -4,12 +4,13 @@ import com.example.myjaddon.common.register.EntityTypeRegistry;
 import com.example.myjaddon.common.register.MoveTypeRegistry;
 import com.example.myjaddon.common.register.SoundRegistry;
 import com.example.myjaddon.common.register.StandTypeRegistry;
+import com.example.myjaddon.common.stand.TheHandTheWorldTimestopHits;
 import com.mojang.logging.LogUtils;
 import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
 
 public final class ExampleAddon {
-    public static final String MOD_ID = "myjaddon";
+    public static final String MOD_ID = "thehandtheworld";
     public static final String BASE_CONTROLLER = "base_controller";
     /** Shared logger for addon registration and timestop events. */
     public static final Logger LOGGER = LogUtils.getLogger();
@@ -23,11 +24,12 @@ public final class ExampleAddon {
         MoveTypeRegistry.REGISTRY.register();
         SoundRegistry.REGISTRY.register();
         EntityTypeRegistry.registerAttributes();
+        TheHandTheWorldTimestopHits.register();
         LOGGER.info("Registered The Hand: The World");
     }
 
     /**
-     * Builds a resource location in the {@code myjaddon} namespace.
+     * Builds a resource location in the {@code thehandtheworld} namespace.
      *
      * @param path path inside the namespace
      * @return the resource location

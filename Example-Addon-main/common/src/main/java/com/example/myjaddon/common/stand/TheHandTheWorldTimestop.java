@@ -1,13 +1,11 @@
 package com.example.myjaddon.common.stand;
 
 import com.example.myjaddon.ExampleAddon;
-import com.example.myjaddon.common.register.SoundRegistry;
 import net.arna.jcraft.common.network.s2c.ShaderActivationPacket;
 import net.arna.jcraft.common.tickable.Timestops;
 import net.arna.jcraft.platform.JComponentPlatformUtils;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
@@ -48,17 +46,15 @@ public final class TheHandTheWorldTimestop {
     }
 
     /**
-     * Plays the configurable resume sound. The default clip is JCraft's timestop sound.
+     * Resume is intentionally silent until a dedicated resume ogg exists.
+     * Playing JCraft's The World clip here sounded like Dio on the next H press.
      *
      * @param stand stand whose timestop just ended
      */
     public static void playResume(TheHandTheWorldEntity stand) {
-        if (!(stand.level() instanceof ServerLevel world)) {
-            ExampleAddon.LOGGER.warn("Skipped time-resume sound because {} is not on a server level", stand);
-            return;
-        }
-        world.playSound(null, stand.getX(), stand.getY(), stand.getZ(),
-                SoundRegistry.THE_HAND_WORLD_TIMERESUME.get(), SoundSource.PLAYERS, 1f, 1f);
+        ExampleAddon.LOGGER.info(
+                "The Hand: The World resumed time for {} with no resume sound",
+                stand.getName().getString());
     }
 
     private static boolean inOuterShell(Vec3 origin, Vec3 target) {
