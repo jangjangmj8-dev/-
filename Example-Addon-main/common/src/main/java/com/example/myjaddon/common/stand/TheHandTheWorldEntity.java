@@ -36,6 +36,7 @@ public class TheHandTheWorldEntity extends StandEntity<TheHandTheWorldEntity, Th
             TheHandTheWorldMoves::register,
             State.class);
     public static final StandData DATA = StandData.builder()
+            .evolution(true)
             .info(StandInfo.builder()
                     .name(Component.translatable("entity.thehandtheworld.the_hand_the_world"))
                     .proCount(5)
