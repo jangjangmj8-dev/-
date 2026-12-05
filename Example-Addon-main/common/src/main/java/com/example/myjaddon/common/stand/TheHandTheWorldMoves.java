@@ -1,5 +1,7 @@
 package com.example.myjaddon.common.stand;
 
+import com.example.myjaddon.common.attack.TheHandTheWorldEraseAttack;
+import com.example.myjaddon.common.attack.TheHandTheWorldEraseGroundAttack;
 import com.example.myjaddon.common.register.SoundRegistry;
 import com.mojang.datafixers.util.Either;
 import it.unimi.dsi.fastutil.ints.IntSet;
@@ -20,8 +22,6 @@ import net.arna.jcraft.common.attack.moves.shared.TimeSkipMove;
 import net.arna.jcraft.common.attack.moves.shared.TimeStopMove;
 import net.arna.jcraft.common.attack.moves.shared.TossChargeMove;
 import net.arna.jcraft.common.attack.moves.shared.TossMove;
-import net.arna.jcraft.common.attack.moves.thehand.EraseGroundAttack;
-import net.arna.jcraft.common.attack.moves.thehand.SimpleEraseAttack;
 import net.arna.jcraft.common.util.JParticleType;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.level.block.Blocks;
@@ -97,32 +97,33 @@ public final class TheHandTheWorldMoves {
             .withHyperArmor()
             .withLaunch()
             .withInfo(Component.literal("Home Run!"), Component.literal("Uninterruptible launcher."));
-    public static final EraseGroundAttack<TheHandTheWorldEntity> ERASE_GROUND = new EraseGroundAttack<TheHandTheWorldEntity>(120, 18, 29, 0.75f,
-            8.0f, 14, 2.0f, 0, 0.35f)
+    public static final TheHandTheWorldEraseGroundAttack ERASE_GROUND = new TheHandTheWorldEraseGroundAttack(
+            120, 18, 29, 0.75f, TheHandTheWorldBalance.ERASE_DAMAGE, 14, 2.0f, 0, 0.35f)
             .withSound(JSoundRegistry.THE_HAND_SWIPE)
             .withAnim(TheHandTheWorldEntity.State.ERASE_GROUND)
             .withImpactSound(JSoundRegistry.IMPACT_12)
             .withInfo(Component.literal("Erase"), Component.literal("Erases the ground in front of the user."))
             .withStaticY()
             .withArmor(2);
-    public static final SimpleEraseAttack<TheHandTheWorldEntity> ERASE = new SimpleEraseAttack<TheHandTheWorldEntity>(120, 18, 29, 0.75f,
-            8.0f, 14, 2.0f, 0, 0)
+    public static final TheHandTheWorldEraseAttack ERASE = new TheHandTheWorldEraseAttack(
+            120, 18, 29, 0.75f, TheHandTheWorldBalance.ERASE_DAMAGE, 14, 2.0f, 0, 0)
             .withSound(JSoundRegistry.THE_HAND_SWIPE)
             .withAnim(TheHandTheWorldEntity.State.ERASE)
             .withCrouchingVariant(ERASE_GROUND)
             .withImpactSound(JSoundRegistry.IMPACT_12)
             .withArmor(2)
             .withInfo(Component.literal("Erase"), Component.literal("Slow, unblockable attack."));
-    public static final SimpleAttack<TheHandTheWorldEntity> GRAB_HIT = new SimpleAttack<TheHandTheWorldEntity>(0, 14, 16,
-            0.75f, 8f, 5, 1.75f, 1.5f, 0f)
-            .withImpactSound(JSoundRegistry.IMPACT_1)
-            .withLaunch()
-            .withHitSpark(JParticleType.HIT_SPARK_2)
-            .withInfo(Component.literal("Grab (Hit)"), Component.empty());
+    public static final TheHandTheWorldEraseAttack GRAB_HIT = new TheHandTheWorldEraseAttack(
+            0, 14, 16, 0.75f, TheHandTheWorldBalance.GRAB_ERASE_DAMAGE, 14, 2.0f, 0, 0)
+            .withSound(JSoundRegistry.THE_HAND_SWIPE)
+            .withImpactSound(JSoundRegistry.IMPACT_12)
+            .withInfo(Component.literal("Grab (Erase)"),
+                    Component.literal("Special 1 erase on confirm. Much higher true damage."));
     public static final GrabAttack<TheHandTheWorldEntity, TheHandTheWorldEntity.State> GRAB = new GrabAttack<>(300, 10, 20,
             0.75f, 0f, 16, 1.5f, 0f, 0f, GRAB_HIT, StateContainer.of(TheHandTheWorldEntity.State.GRAB_HIT))
             .withSound(JSoundRegistry.THE_HAND_GRAB)
-            .withInfo(Component.literal("Grab"), Component.literal("unblockable, knocks back"));
+            .withInfo(Component.literal("Grab"),
+                    Component.literal("Unblockable grab. Confirm erases like special 1 with heavy true damage."));
     public static final TimeStopMove<TheHandTheWorldEntity> TIME_STOP = new TimeStopMove<TheHandTheWorldEntity>(
             TheHandTheWorldBalance.TIME_STOP_COOLDOWN,
             TheHandTheWorldBalance.TIME_STOP_WINDUP,

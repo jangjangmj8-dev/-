@@ -21,6 +21,13 @@ public final class TheHandTheWorldBalance {
     public static final int TIME_STOP_MOVE_DURATION = 52;
     /** Cooldown copied from The World's timeskip. */
     public static final int TIME_SKIP_COOLDOWN = 300;
+    /** Special 1 erase true damage, matching The Hand. */
+    public static final float ERASE_DAMAGE = 8.0f;
+    /**
+     * Special 3 grab-confirm erase true damage.
+     * Same erase rules as special 1, but roughly 3x the player damage.
+     */
+    public static final float GRAB_ERASE_DAMAGE = 24.0f;
 
     private TheHandTheWorldBalance() {
     }

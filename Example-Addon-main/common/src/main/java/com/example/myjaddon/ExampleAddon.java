@@ -1,6 +1,7 @@
 package com.example.myjaddon;
 
 import com.example.myjaddon.common.register.EntityTypeRegistry;
+import com.example.myjaddon.common.register.MoveTypeRegistry;
 import com.example.myjaddon.common.register.SoundRegistry;
 import com.example.myjaddon.common.register.StandTypeRegistry;
 import com.mojang.logging.LogUtils;
@@ -19,6 +20,7 @@ public final class ExampleAddon {
     public static void init() {
         EntityTypeRegistry.REGISTRY.register();
         StandTypeRegistry.REGISTRY.register();
+        MoveTypeRegistry.REGISTRY.register();
         SoundRegistry.REGISTRY.register();
         EntityTypeRegistry.registerAttributes();
         LOGGER.info("Registered The Hand: The World");
