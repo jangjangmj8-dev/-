@@ -15,9 +15,9 @@ public final class TheHandTheWorldBalance {
     public static final double TIME_SKIP_BLOCKS = 14.0;
     /**
      * Timestop cooldown.
-     * 20 seconds (400 ticks) shorter than The World's 1400.
+     * 25 seconds (500 ticks).
      */
-    public static final int TIME_STOP_COOLDOWN = 1000;
+    public static final int TIME_STOP_COOLDOWN = 500;
     /**
      * Windup before timestop starts.
      * One second (20 ticks) faster than The World's 45.

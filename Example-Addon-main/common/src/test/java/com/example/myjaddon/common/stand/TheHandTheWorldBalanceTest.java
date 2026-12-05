@@ -29,12 +29,12 @@ class TheHandTheWorldBalanceTest {
     }
 
     /**
-     * Timestop cooldown is 20 seconds shorter than The World's 1400 ticks.
+     * Timestop cooldown is 25 seconds (500 ticks).
      */
     @Test
-    void timestopCooldownIsTwentySecondsShorterThanTheWorld() {
-        assertEquals(1000, TheHandTheWorldBalance.TIME_STOP_COOLDOWN);
-        assertEquals(1400 - 400, TheHandTheWorldBalance.TIME_STOP_COOLDOWN);
+    void timestopCooldownIsTwentyFiveSeconds() {
+        assertEquals(500, TheHandTheWorldBalance.TIME_STOP_COOLDOWN);
+        assertEquals(25 * 20, TheHandTheWorldBalance.TIME_STOP_COOLDOWN);
     }
 
     /**
