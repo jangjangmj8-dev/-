@@ -102,7 +102,7 @@ public final class TheHandTheWorldMoves {
             .withSound(JSoundRegistry.THE_HAND_SWIPE)
             .withAnim(TheHandTheWorldEntity.State.ERASE_GROUND)
             .withImpactSound(JSoundRegistry.IMPACT_12)
-            .withInfo(Component.literal("Erase"), Component.literal("Erases the ground in front of the user."))
+            .withInfo(Component.literal("Erase"), Component.literal("Erases the ground. Deletes hit mobs."))
             .withStaticY()
             .withArmor(2);
     public static final TheHandTheWorldEraseAttack ERASE = new TheHandTheWorldEraseAttack(
@@ -112,7 +112,8 @@ public final class TheHandTheWorldMoves {
             .withCrouchingVariant(ERASE_GROUND)
             .withImpactSound(JSoundRegistry.IMPACT_12)
             .withArmor(2)
-            .withInfo(Component.literal("Erase"), Component.literal("Slow, unblockable attack."));
+            .withInfo(Component.literal("Erase"),
+                    Component.literal("Unblockable. Deletes hit mobs. Players take 12 true damage."));
     public static final TheHandTheWorldEraseAttack GRAB_HIT = new TheHandTheWorldEraseAttack(
             0, 14, 16, 0.75f, TheHandTheWorldBalance.GRAB_ERASE_DAMAGE, 14, 2.0f, 0, 0)
             .withSound(JSoundRegistry.THE_HAND_SWIPE)
