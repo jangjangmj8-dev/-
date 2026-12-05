@@ -6,7 +6,10 @@ import net.arna.jcraft.api.attack.IAttacker;
 import net.arna.jcraft.api.attack.MoveType;
 import net.arna.jcraft.api.attack.core.RunMoment;
 import net.arna.jcraft.api.attack.moves.AbstractMove;
+import net.minecraft.world.entity.LivingEntity;
 import org.jetbrains.annotations.NotNull;
+
+import java.util.Set;
 
 /**
  * A custom move for The Hand's H key (utility slot) that triggers The World's Time Stop ability.
@@ -34,6 +37,11 @@ public class TimeStopMove<A extends IAttacker<? extends A, ?>> extends AbstractM
     }
 
     @Override
+    public @NotNull Set<LivingEntity> perform(A attacker, LivingEntity user) {
+        return Set.of();
+    }
+
+    @Override
     protected @NotNull TimeStopMove<A> getThis() {
         return this;
     }
@@ -55,7 +63,7 @@ public class TimeStopMove<A extends IAttacker<? extends A, ?>> extends AbstractM
                     windup(),
                     duration(),
                     moveDistance()
-            ).apply(instance, TimeStopMove::new);
+            ).apply(instance, applyExtras(TimeStopMove::new));
         }
     }
 }

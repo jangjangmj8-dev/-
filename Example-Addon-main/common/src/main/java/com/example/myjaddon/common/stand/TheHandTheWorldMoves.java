@@ -17,7 +17,6 @@ import net.arna.jcraft.common.attack.moves.shared.MainBarrageAttack;
 import net.arna.jcraft.common.attack.moves.shared.SimpleAttack;
 import net.arna.jcraft.common.attack.moves.shared.SimpleMultiHitAttack;
 import net.arna.jcraft.common.attack.moves.shared.SimpleUppercutAttack;
-import net.arna.jcraft.common.attack.moves.shared.Stomp2Attack;
 import net.arna.jcraft.common.attack.moves.shared.TimeSkipMove;
 import net.arna.jcraft.common.attack.moves.shared.TimeStopMove;
 import net.arna.jcraft.common.attack.moves.shared.TossChargeMove;
@@ -31,7 +30,7 @@ import net.minecraft.world.level.block.Blocks;
  * H is JCraft's ultimate key. Mouse 5 is JCraft's utility key.
  */
 public final class TheHandTheWorldMoves {
-    public static final Stomp2Attack<TheHandTheWorldEntity> CROUCHING_LIGHT_FOLLOWUP = new Stomp2Attack<TheHandTheWorldEntity>(0,
+    public static final SimpleUppercutAttack<TheHandTheWorldEntity> CROUCHING_LIGHT_FOLLOWUP = new SimpleUppercutAttack<TheHandTheWorldEntity>(0,
             13, 20, 0.6f, 6f, 15, 1.75f, 0.3f, 0.4f, -0.3f)
             .withAnim(TheHandTheWorldEntity.State.CROUCHING_LIGHT_FOLLOWUP)
             .withImpactSound(JSoundRegistry.IMPACT_1)

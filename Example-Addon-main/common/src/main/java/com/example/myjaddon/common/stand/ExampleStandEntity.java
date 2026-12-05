@@ -19,6 +19,7 @@ import net.arna.jcraft.common.attack.moves.shared.SimpleAttack;
 import net.arna.jcraft.common.util.StandAnimationState;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -71,7 +72,7 @@ public class ExampleStandEntity extends StandEntity<ExampleStandEntity, ExampleS
      */
     public void startTimeStop() {
         this.timeStopTicks = TIME_STOP_DURATION;
-        this.level().playSound(null, this.blockPosition(), JSoundRegistry.STAR_PLATINUM_BARRAGE,
+        this.level().playSound(null, this.blockPosition(), JSoundRegistry.STAR_PLATINUM_BARRAGE.get(),
                 net.minecraft.sounds.SoundSource.HOSTILE, 1.0f, 0.5f);
     }
 
@@ -98,8 +99,8 @@ public class ExampleStandEntity extends StandEntity<ExampleStandEntity, ExampleS
             return;
         }
 
-        Player user = this.getUser();
-        if (user == null) {
+        LivingEntity user = this.getUser();
+        if (!(user instanceof Player)) {
             return;
         }
         double radius = 25.0;
@@ -122,7 +123,7 @@ public class ExampleStandEntity extends StandEntity<ExampleStandEntity, ExampleS
      * Called when time stop ends. Time resumes naturally.
      */
     private void resumeTime() {
-        this.level().playSound(null, this.blockPosition(), JSoundRegistry.STAR_PLATINUM_BARRAGE,
+        this.level().playSound(null, this.blockPosition(), JSoundRegistry.STAR_PLATINUM_BARRAGE.get(),
                 net.minecraft.sounds.SoundSource.HOSTILE, 1.0f, 1.2f);
     }
 

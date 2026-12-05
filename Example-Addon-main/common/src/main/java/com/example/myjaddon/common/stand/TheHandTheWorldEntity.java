@@ -30,7 +30,6 @@ public class TheHandTheWorldEntity extends StandEntity<TheHandTheWorldEntity, Th
     public static final MoveSet<TheHandTheWorldEntity, State> MOVE_SET = MoveSetManager.create(
             StandTypeRegistry.THE_HAND_THE_WORLD,
             TheHandTheWorldMoves::register,
-            TheHandTheWorldEntity.class,
             State.class);
     public static final StandData DATA = StandData.builder()
             .info(StandInfo.builder()

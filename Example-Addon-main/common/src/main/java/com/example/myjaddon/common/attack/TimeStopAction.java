@@ -2,10 +2,8 @@ package com.example.myjaddon.common.attack;
 
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
-import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.NonNull;
-import lombok.RequiredArgsConstructor;
 import net.arna.jcraft.api.attack.IAttacker;
 import net.arna.jcraft.api.attack.core.MoveAction;
 import net.arna.jcraft.api.attack.core.MoveActionType;
@@ -22,7 +20,6 @@ import java.util.Set;
  * immediately when the move is activated.
  */
 @Getter
-@RequiredArgsConstructor(access = AccessLevel.PRIVATE)
 public class TimeStopAction extends MoveAction<TimeStopAction, IAttacker<?, ?>> {
 
     public static TimeStopAction timeStop() {
