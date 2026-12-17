@@ -11,4 +11,7 @@ public interface StandTypeRegistry {
 
     RegistrySupplier<StandType> THE_HAND_THE_WORLD = REGISTRY.register(ExampleAddon.id("the_hand_the_world"), () ->
             StandType.of(ExampleAddon.id("the_hand_the_world"), EntityTypeRegistry.THE_HAND_THE_WORLD));
+
+    RegistrySupplier<StandType> WONDER_OF_U = REGISTRY.register(ExampleAddon.id("wonder_of_u"), () ->
+            StandType.of(ExampleAddon.id("wonder_of_u"), EntityTypeRegistry.WONDER_OF_U));
 }

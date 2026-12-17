@@ -9,7 +9,26 @@
   "entity.thehandtheworld.the_hand_the_world.info.pro5": "Timestop that shreds startup",
   "entity.thehandtheworld.the_hand_the_world.info.con1": "Clear rock-paper-scissors counters",
   "entity.thehandtheworld.the_hand_the_world.info.con2": "Low speed",
+  "entity.thehandtheworld.wonder_of_u": "Wonder of U",
+  "entity.thehandtheworld.wonder_of_u.desc": "Calamity flows. Do not fight the current.",
+  "entity.thehandtheworld.wonder_of_u.info.desc": "Stacks calamity to ruin foes. Counters, pilot mode, and rock creatures.",
+  "entity.thehandtheworld.wonder_of_u.info.pro1": "Overwhelming late-game calamity",
+  "entity.thehandtheworld.wonder_of_u.info.pro2": "Utility and ultimate counters",
+  "entity.thehandtheworld.wonder_of_u.info.pro3": "Pilot mode through walls",
+  "entity.thehandtheworld.wonder_of_u.info.pro4": "Level-10 execution sequence",
+  "entity.thehandtheworld.wonder_of_u.info.con1": "Weak before calamity stacks",
+  "entity.thehandtheworld.wonder_of_u.info.con2": "Soft & Wet: Go Beyond hits 5x",
+  "effect.thehandtheworld.calamity": "Calamity",
+  "effect.thehandtheworld.obladi": "Obladi Oblada",
+  "message.thehandtheworld.wonder_of_u.no_target": "There is no suitable being nearby.",
   "subtitles.thehandtheworld.the_hand_world_summon": "The Hand: The World summons",
   "subtitles.thehandtheworld.the_hand_world_timestop": "Time stops",
-  "subtitles.thehandtheworld.the_hand_world_timeresume": "Time resumes"
+  "subtitles.thehandtheworld.the_hand_world_timeresume": "Time resumes",
+  "subtitles.thehandtheworld.wonder_of_u.flow": "Calamity flows",
+  "subtitles.thehandtheworld.wonder_of_u_summon": "Wonder of U summons",
+  "subtitles.thehandtheworld.wonder_of_u_calamity": "Calamity flows onward",
+  "subtitles.thehandtheworld.wonder_of_u_counter": "Wonder of U counter",
+  "subtitles.thehandtheworld.wonder_of_u_ultimate": "Wonder of U ultimate",
+  "subtitles.thehandtheworld.wonder_of_u_rain": "Rain of calamity"
 }
+

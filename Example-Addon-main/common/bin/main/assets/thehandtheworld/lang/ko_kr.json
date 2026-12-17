@@ -9,7 +9,20 @@
   "entity.thehandtheworld.the_hand_the_world.info.pro5": "시간 정지로 초속 박살",
   "entity.thehandtheworld.the_hand_the_world.info.con1": "가위바위보처럼 명확한 카운터",
   "entity.thehandtheworld.the_hand_the_world.info.con2": "낮은 속도",
+  "entity.thehandtheworld.wonder_of_u": "원더 오브 유",
+  "entity.thehandtheworld.wonder_of_u.desc": "재앙은 흘러가는 법이지. 흐름을 거스르지 말게.",
+  "entity.thehandtheworld.wonder_of_u.info.desc": "재앙을 쌓아 상대를 파멸로 이끄는 스탠드. 카운터와 파일럿, 바위 생물을 쓴다.",
+  "entity.thehandtheworld.wonder_of_u.info.pro1": "재앙 스택으로 후반이 압도적",
+  "entity.thehandtheworld.wonder_of_u.info.pro2": "카운터와 궁극 카운터",
+  "entity.thehandtheworld.wonder_of_u.info.pro3": "파일럿으로 벽을 넘는 견제",
+  "entity.thehandtheworld.wonder_of_u.info.pro4": "레벨 10 즉사 시퀀스",
+  "entity.thehandtheworld.wonder_of_u.info.con1": "초반 재앙이 없으면 약함",
+  "entity.thehandtheworld.wonder_of_u.info.con2": "소프트&웨트 고 비욘드에 취약",
+  "effect.thehandtheworld.calamity": "재앙",
+  "effect.thehandtheworld.obladi": "오블라디 오블라다",
+  "message.thehandtheworld.wonder_of_u.no_target": "주변에 알맞은 존재가 없습니다.",
   "subtitles.thehandtheworld.the_hand_world_summon": "더 핸드: 더 월드 소환",
   "subtitles.thehandtheworld.the_hand_world_timestop": "시간이 멈춘다",
-  "subtitles.thehandtheworld.the_hand_world_timeresume": "시간이 다시 흐른다"
+  "subtitles.thehandtheworld.the_hand_world_timeresume": "시간이 다시 흐른다",
+  "subtitles.thehandtheworld.wonder_of_u.flow": "재앙은 흘러가는 법이지"
 }

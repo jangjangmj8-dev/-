@@ -14,5 +14,41 @@
   "the_hand_world_timeresume": {
     "subtitle": "subtitles.thehandtheworld.the_hand_world_timeresume",
     "sounds": []
+  },
+  "wonder_of_u_summon": {
+    "subtitle": "subtitles.thehandtheworld.wonder_of_u_summon",
+    "sounds": [
+      "thehandtheworld:wonder_of_u_summon"
+    ]
+  },
+  "wonder_of_u_flow": {
+    "subtitle": "subtitles.thehandtheworld.wonder_of_u.flow",
+    "sounds": [
+      "thehandtheworld:wonder_of_u_flow"
+    ]
+  },
+  "wonder_of_u_calamity": {
+    "subtitle": "subtitles.thehandtheworld.wonder_of_u_calamity",
+    "sounds": [
+      "thehandtheworld:wonder_of_u_calamity"
+    ]
+  },
+  "wonder_of_u_counter": {
+    "subtitle": "subtitles.thehandtheworld.wonder_of_u_counter",
+    "sounds": [
+      "thehandtheworld:wonder_of_u_counter"
+    ]
+  },
+  "wonder_of_u_ultimate": {
+    "subtitle": "subtitles.thehandtheworld.wonder_of_u_ultimate",
+    "sounds": [
+      "thehandtheworld:wonder_of_u_ultimate"
+    ]
+  },
+  "wonder_of_u_rain": {
+    "subtitle": "subtitles.thehandtheworld.wonder_of_u_rain",
+    "sounds": [
+      "thehandtheworld:wonder_of_u_rain"
+    ]
   }
 }

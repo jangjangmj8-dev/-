@@ -7,7 +7,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.sounds.SoundEvent;
 
 /**
- * Sound events for The Hand: The World.
+ * Sound events for The Hand: The World and Wonder of U.
  * Drop matching {@code .ogg} files in {@code assets/thehandtheworld/sounds/}.
  */
 public interface SoundRegistry {
@@ -27,4 +27,28 @@ public interface SoundRegistry {
      */
     RegistrySupplier<SoundEvent> THE_HAND_WORLD_TIMERESUME = REGISTRY.register("the_hand_world_timeresume",
             () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("the_hand_world_timeresume")));
+
+    /** Wonder of U summon line. */
+    RegistrySupplier<SoundEvent> WONDER_OF_U_SUMMON = REGISTRY.register("wonder_of_u_summon",
+            () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("wonder_of_u_summon")));
+
+    /** Classic flow / calamity dialogue. */
+    RegistrySupplier<SoundEvent> WONDER_OF_U_FLOW = REGISTRY.register("wonder_of_u_flow",
+            () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("wonder_of_u_flow")));
+
+    /** Longer calamity speech (heavy / ultimate setup). */
+    RegistrySupplier<SoundEvent> WONDER_OF_U_CALAMITY = REGISTRY.register("wonder_of_u_calamity",
+            () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("wonder_of_u_calamity")));
+
+    /** Counter dialogue. */
+    RegistrySupplier<SoundEvent> WONDER_OF_U_COUNTER = REGISTRY.register("wonder_of_u_counter",
+            () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("wonder_of_u_counter")));
+
+    /** Ultimate dialogue. */
+    RegistrySupplier<SoundEvent> WONDER_OF_U_ULTIMATE = REGISTRY.register("wonder_of_u_ultimate",
+            () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("wonder_of_u_ultimate")));
+
+    /** Rain of calamity dialogue. */
+    RegistrySupplier<SoundEvent> WONDER_OF_U_RAIN = REGISTRY.register("wonder_of_u_rain",
+            () -> SoundEvent.createVariableRangeEvent(ExampleAddon.id("wonder_of_u_rain")));
 }

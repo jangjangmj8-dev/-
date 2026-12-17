@@ -2,6 +2,7 @@ package com.example.myjaddon.fabric.datagen;
 
 import com.example.myjaddon.common.register.StandTypeRegistry;
 import com.example.myjaddon.common.stand.TheHandTheWorldEntity;
+import com.example.myjaddon.common.stand.wou.WonderOfUEntity;
 import net.arna.jcraft.api.datagen.JCraftStandDataProvider;
 import net.arna.jcraft.api.stand.StandData;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -17,5 +18,6 @@ public class ExampleAddonStandDataProvider extends JCraftStandDataProvider {
     @Override
     protected void configure(BiConsumer<ResourceLocation, StandData> provider) {
         provider.accept(StandTypeRegistry.THE_HAND_THE_WORLD.getId(), TheHandTheWorldEntity.DATA);
+        provider.accept(StandTypeRegistry.WONDER_OF_U.getId(), WonderOfUEntity.DATA);
     }
 }
